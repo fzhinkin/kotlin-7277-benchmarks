@@ -1,0 +1,237 @@
+[
+  {
+    "benchmark" : "org.example.CommonMapBenchmark.getFromDefaultMap",
+    "mode" : "avgt",
+    "compilationMode": "Production",
+    "configurationName" : "main",
+    "warmupIterations" : 5,
+    "warmupTime" : "1 sec",
+    "measurementIterations" : 5,
+    "measurementTime" : "1 sec",
+    "params" : {
+          
+    },
+    "advanced" : {
+          
+    },
+    "primaryMetric" : {
+       "score": 16.03705292555575,
+       "scoreError": 0.8211499544130659,
+       "scoreConfidence" : [
+          15.215902971142683,
+          16.858202879968815
+       ],
+       "scorePercentiles" : {
+          "0.00" : 14.606671511665676,
+          "25.00" : 15.18110790388566,
+          "50.00" : 16.2717853056383,
+          "75.00" : 16.775631757184556,
+          "90.00" : 17.121402845901148,
+          "99.00" : 17.121402845901148,
+          "99.90" : 17.121402845901148,
+          "99.99" : 17.121402845901148,
+          "100.00" : 17.121402845901148
+       },
+       "scoreUnit" : "ns/op",
+       "rawData" : [
+           [
+             14.606671511665676,
+             16.2717853056383,
+             15.755544296105645,
+             16.429860668467963,
+             17.121402845901148
+           ]
+       ]
+    },
+    "secondaryMetrics" : {
+    }
+  },
+  {
+    "benchmark" : "org.example.CommonMapBenchmark.getFromRegularMap",
+    "mode" : "avgt",
+    "compilationMode": "Production",
+    "configurationName" : "main",
+    "warmupIterations" : 5,
+    "warmupTime" : "1 sec",
+    "measurementIterations" : 5,
+    "measurementTime" : "1 sec",
+    "params" : {
+          
+    },
+    "advanced" : {
+          
+    },
+    "primaryMetric" : {
+       "score": 16.08458206110873,
+       "scoreError": 0.7120470200613339,
+       "scoreConfidence" : [
+          15.372535041047396,
+          16.796629081170064
+       ],
+       "scorePercentiles" : {
+          "0.00" : 14.887556243435291,
+          "25.00" : 15.425194991053846,
+          "50.00" : 16.080920089110464,
+          "75.00" : 16.745800117162744,
+          "90.00" : 17.144207410956767,
+          "99.00" : 17.144207410956767,
+          "99.90" : 17.144207410956767,
+          "99.99" : 17.144207410956767,
+          "100.00" : 17.144207410956767
+       },
+       "scoreUnit" : "ns/op",
+       "rawData" : [
+           [
+             15.962833738672401,
+             16.080920089110464,
+             14.887556243435291,
+             17.144207410956767,
+             16.347392823368725
+           ]
+       ]
+    },
+    "secondaryMetrics" : {
+    }
+  },
+  {
+    "benchmark" : "org.example.CommonMapBenchmark.getNonExistingValueFromDefaultMap",
+    "mode" : "avgt",
+    "compilationMode": "Production",
+    "configurationName" : "main",
+    "warmupIterations" : 5,
+    "warmupTime" : "1 sec",
+    "measurementIterations" : 5,
+    "measurementTime" : "1 sec",
+    "params" : {
+          
+    },
+    "advanced" : {
+          
+    },
+    "primaryMetric" : {
+       "score": 24.827710658787716,
+       "scoreError": 0.7815871263211657,
+       "scoreConfidence" : [
+          24.04612353246655,
+          25.609297785108883
+       ],
+       "scorePercentiles" : {
+          "0.00" : 23.46542437350486,
+          "25.00" : 24.02955017834077,
+          "50.00" : 25.05316308989577,
+          "75.00" : 25.513144923680635,
+          "90.00" : 25.886821366580254,
+          "99.00" : 25.886821366580254,
+          "99.90" : 25.886821366580254,
+          "99.99" : 25.886821366580254,
+          "100.00" : 25.886821366580254
+       },
+       "scoreUnit" : "ns/op",
+       "rawData" : [
+           [
+             25.05316308989577,
+             25.139468480781016,
+             25.886821366580254,
+             24.59367598317668,
+             23.46542437350486
+           ]
+       ]
+    },
+    "secondaryMetrics" : {
+    }
+  },
+  {
+    "benchmark" : "org.example.CommonMapBenchmark.getValueFromDefaultMap",
+    "mode" : "avgt",
+    "compilationMode": "Production",
+    "configurationName" : "main",
+    "warmupIterations" : 5,
+    "warmupTime" : "1 sec",
+    "measurementIterations" : 5,
+    "measurementTime" : "1 sec",
+    "params" : {
+          
+    },
+    "advanced" : {
+          
+    },
+    "primaryMetric" : {
+       "score": 19.188137352062398,
+       "scoreError": 0.9847905827525997,
+       "scoreConfidence" : [
+          18.2033467693098,
+          20.172927934814997
+       ],
+       "scorePercentiles" : {
+          "0.00" : 18.03130216496154,
+          "25.00" : 18.109048359077306,
+          "50.00" : 19.029880220533734,
+          "75.00" : 20.34635491081182,
+          "90.00" : 20.35213331279875,
+          "99.00" : 20.35213331279875,
+          "99.90" : 20.35213331279875,
+          "99.99" : 20.35213331279875,
+          "100.00" : 20.35213331279875
+       },
+       "scoreUnit" : "ns/op",
+       "rawData" : [
+           [
+             18.186794553193074,
+             20.340576508824885,
+             20.35213331279875,
+             18.03130216496154,
+             19.029880220533734
+           ]
+       ]
+    },
+    "secondaryMetrics" : {
+    }
+  },
+  {
+    "benchmark" : "org.example.CommonMapBenchmark.getValueFromRegularMap",
+    "mode" : "avgt",
+    "compilationMode": "Production",
+    "configurationName" : "main",
+    "warmupIterations" : 5,
+    "warmupTime" : "1 sec",
+    "measurementIterations" : 5,
+    "measurementTime" : "1 sec",
+    "params" : {
+          
+    },
+    "advanced" : {
+          
+    },
+    "primaryMetric" : {
+       "score": 17.66012163353406,
+       "scoreError": 0.3306188620888299,
+       "scoreConfidence" : [
+          17.32950277144523,
+          17.99074049562289
+       ],
+       "scorePercentiles" : {
+          "0.00" : 16.986985386591392,
+          "25.00" : 17.389409995067496,
+          "50.00" : 17.817997844309943,
+          "75.00" : 17.851895166612685,
+          "90.00" : 17.860259653989793,
+          "99.00" : 17.860259653989793,
+          "99.90" : 17.860259653989793,
+          "99.99" : 17.860259653989793,
+          "100.00" : 17.860259653989793
+       },
+       "scoreUnit" : "ns/op",
+       "rawData" : [
+           [
+             17.817997844309943,
+             17.84353067923558,
+             17.860259653989793,
+             16.986985386591392,
+             17.791834603543602
+           ]
+       ]
+    },
+    "secondaryMetrics" : {
+    }
+  }
+]
